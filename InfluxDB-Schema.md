@@ -91,7 +91,7 @@
 | fi_id         | A or B		| | | | |
 | fi_server_port | x/yy or PC-xxxx | | | | |
 | peer			| | blade-x |	rack-unit-x | N/A | blade-x	|
-| peer_type     | | blade | rack | N/A| S-blade |
+| peer_type     | | blade | rack | N/A| S-chassis |
 | peer_port     | x/yy | adaptor-2/ext-eth-5 | adaptor-1/ext-eth-1 | slot-1/fabric/port-1 | slot-2/shared-io-module/fabric/port-5 |
 | peer_service_profile          | string | | | | |
 
@@ -137,7 +137,6 @@
 
 ## VnicStats 
 
-
 | Tag keys		|	Tag Values	| blades in 5108 Chassis | in Rack server | in FEX | in S-series server |
 | ------------- | ------------- | ------------- 			| 			 ------------- |	 ------------- | ------------- | 
 |adaptor| adaptor-x  ||||
@@ -148,9 +147,9 @@
 |domain_name|string|
 |fi_id| A or B |
 |location| string|
-|peer|
-|peer_type|
-|peer_port|
+|peer||
+|peer_type||IOM| FI or FEX| N/A| FI or FEX
+|peer_port|x/yy| |
 |server||blade-x|rack-unit-x|N/A|blade-x|
 | profile | string |  | |  | |
 | transport     | FC or Eth | 
