@@ -147,7 +147,7 @@
 |domain_name|string|
 |fi_id| A or B |
 |location| string|
-|peer||
+|peer||IOM-x|FI-A or FI-B or fex-x|N/A|FI-A or FI-B or fex-x|
 |peer_type||IOM| FI or FEX| N/A| FI or FEX
 |peer_port|x/yy| |
 |server||blade-x|rack-unit-x|N/A|blade-x|
