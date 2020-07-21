@@ -90,9 +90,9 @@
 | domain        | IP address  	| | | | |
 | fi_id         | A or B		| | | | |
 | fi_server_port | x/yy or PC-xxxx | | | | |
-| peer			| | blade-x |	rack-unit-x | N/A | blade-x	|
+| peer			| | blade-x |	rack-unit-x | N/A | chassis-x	|
 | peer_type     | | blade | rack | N/A| S-chassis |
-| peer_port     | x/yy | adaptor-2/ext-eth-5 | adaptor-1/ext-eth-1 | slot-1/fabric/port-1 | slot-2/shared-io-module/fabric/port-5 |
+| peer_port     | x/yy | adaptor-2/ext-eth-5 | adaptor-1/ext-eth-1 | N/A | slot-2/shared-io-module/fabric/port-5 |
 | peer_service_profile          | string | | | | |
 
 
