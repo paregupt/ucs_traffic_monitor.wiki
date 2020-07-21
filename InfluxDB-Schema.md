@@ -61,7 +61,7 @@
 | fi_id         | A or B		| | | | |
 | location      | string		| | | | |
 | peer			| | chassis-x |	rack-unit-x | fex-x | chassis-x	|
-| peer_type     | | chassis | 	rack | fex | S-chassis |
+| peer_type     | | chassis | 	rack | FEX | S-chassis |
 | peer_port     | x/yy | slot-2/fabric/port-1 | adaptor-1/ext-eth-1 | slot-1/fabric/port-1 | slot-1/shared-io-module/fabric/port-4 |
 | port          | x/yy or PC-xxxx | | | | |
 | transport     | ~~FC~~ or Eth | | | | |
@@ -149,7 +149,7 @@
 |location| string|
 |peer||IOM-x|FI-A or FI-B or fex-x|N/A|FI-A or FI-B or fex-x|
 |peer_type||IOM| FI or FEX| N/A| FI or FEX
-|peer_port|x/yy| |
+|peer_port|x/yy| slot-1/host/port-3 |slot-1/switch-ether/port-5 or slot-1/host/port-29|N/A|FI port from fi_port_dictor FEX port from per_bp_port_dict |
 |server||blade-x|rack-unit-x|N/A|blade-x|
 | profile | string |  | |  | |
 | transport     | FC or Eth | 
