@@ -2,31 +2,41 @@
 
 Big thanks to @jon-ae, @IanSJones, @kebrant, @privaldi and Art.
 
+
 ## Changes
-* Support for UCS mini
-* Support for S-series servers connected to FEX
-* Added -vvvv option to enable raw dump of incoming data from UCS - Enhanced debugging.
-* Improved DB schema. Uniform notation of peer, peer_type and peer_port.
-* Uplink port utilization graphs in %
-* Server port utilization graphs in %
-* Top 10 port for RX/TX traffic for FC/Eth 
-* Top 10 servers for RX/TX traffic for FC/Eth 
-* Updated tables panels for Grafana 7 format
-* Updated Stats panels for Grafana 7 format
-* Updated descriptions of panels
-* Fixed color coding of description panels (stopped working after disabling sanitize html flag)
-* Load-balance use-cases on UCS domain traffic dashboard for FC and Eth
-* Graph panel legends changed default from avg and curr to peak and avg. This is configurable if you wish to change it back.
-* No dependency on enabling javascript in grafana anymore. More security. Added alternative approach. Don't need to sanitize html anymore.
-* Navigation menu at the top
-* Changed color scheme
-* Improved top panel (removed table/cell boundaries)
+Total - 19
+
+### New use-cases
+1. Uplink port utilization graphs in %
+1. Server port utilization graphs in %
+1. Top 10 port for RX/TX traffic for FC/Eth 
+1. Top 10 servers for RX/TX traffic for FC/Eth 
+1. Load-balance use-cases on UCS domain traffic dashboard for FC and Eth
+1. Graph panel legends changed default from avg and curr to peak and avg. This is configurable if you wish to change it back.
+
+
+### Other UI Enhancements
+1. Improved Documentation - Added conceptual drawings like UCS Architectural diagram, PAUSE frame monitoring, etc.
+1. Updated tables panels for Grafana 7 format
+1. Updated Stats panels for Grafana 7 format
+1. Updated descriptions of all panels
+1. Fixed color coding of description panels (span stopped working after disabling sanitize html flag)
+1. Improved Security - No dependency on enabling Javascript in Grafana anymore. Added alternative approach for images. Don't need to sanitize html anymore.
+1. Simple navigation via menu at the top
+1. Modern color scheme
+1. Improved panel at the top of the page (removed table/cell boundaries)
+
+### Receiver Enhancements
+1. Support for UCS mini
+1. Support for S-series servers connected to FEX
+1. Added -vvvv option to enable raw dump of incoming data from UCS - Enhanced debugging.
+1. Improved DB schema. Uniform notation of peer, peer_type and peer_port.
 
 ### Todo
-* Revisit description for PAUSE frames
-* Enabling alerting on % utilization of FI ports
-* Revisit description of all panels
-* Time-series view of inventory, status, etc.
+1. Revisit description for PAUSE frames
+1. Enabling alerting on % utilization of FI ports
+1. Revisit description of all panels
+1. Time-series view of inventory, status, etc.
 
 ## Dependency:
 * Grafana v7.1
