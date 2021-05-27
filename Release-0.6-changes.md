@@ -1,0 +1,10 @@
+UTM Collector changes
+
+- Pulls class MgmtEntity to get the FI leadership of primary and subordinate
+
+Front-end UI changes
+
+- Fixed the over-reporting of PAUSE frames in Locations dashboard
+- Added new use-case for top 10 congested servers
+- Edited the links to carry the current time range
+- Edited the links to not open the new tab. Use browser functionality (middle-click or right click > open in new tab) if opening in a new tab is required.
