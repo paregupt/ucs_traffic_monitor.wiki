@@ -1,6 +1,7 @@
 UTM Collector changes
 
 - Pulls class MgmtEntity to get the FI leadership of primary and subordinate
+- Added location in BackplanePortStats
 
 Front-end UI changes
 
@@ -10,3 +11,4 @@ Front-end UI changes
 - Edited the links to carry the current time range
 - Edited the links to not open the new tab. Use browser functionality (middle-click or right click > open in new tab) if opening in a new tab is required.
 - Improved calculation of total FC and Eth traffic on locations dashboard
+- Added location filter in top-10 panels on Locations dashboard
