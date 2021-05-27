@@ -1449,3 +1449,39 @@ version_holder                  :yes
 veth_status                     :A,B
 vid                             :0
 ```
+
+## MgmtEntity
+* Two items per UCS domain, one per FI
+
+```
+Managed Object                  :       MgmtEntity
+--------------
+class_id                        :MgmtEntity
+chassis1                        :FOX1510GLCQ
+chassis2                        :FOX1550GB7D
+chassis3                        :
+chassis_device_io_state1        :ok
+chassis_device_io_state2        :ok
+chassis_device_io_state3        :unknown
+child_action                    :None
+dn                              :sys/mgmt-entity-A
+ha_failure_reason               :none
+ha_readiness                    :ready
+ha_ready                        :yes
+id                              :A
+lead_id_for_auto_install        :None
+leadership                      :primary
+mgmt_services_state             :up
+problems                        :haReady,leadership,membership,umbilical,versionMismatch
+rn                              :mgmt-entity-A
+sacl                            :None
+ssh_auth_keys_csum              :a962f4933cffe267ae7a7fb3d8aae9fc
+ssh_auth_keys_size              :225
+ssh_key_status                  :matched
+ssh_root_pub_key_csum           :cd6b528702d89391ecd293192c1885c6
+ssh_root_pub_key_size           :225
+state                           :up
+status                          :None
+umbilical_state                 :full
+version_mismatch                :no
+```
