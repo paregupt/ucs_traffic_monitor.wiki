@@ -8,3 +8,4 @@ Front-end UI changes
 - Added new use-case for top 10 congested servers
 - Edited the links to carry the current time range
 - Edited the links to not open the new tab. Use browser functionality (middle-click or right click > open in new tab) if opening in a new tab is required.
+- Improved calculation of total FC and Eth traffic on locations dashboard
