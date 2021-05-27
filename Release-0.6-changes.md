@@ -4,6 +4,7 @@ UTM Collector changes
 
 Front-end UI changes
 
+- FI-A and FI-B show their leadership states - Primary or Subordinate
 - Fixed the over-reporting of PAUSE frames in Locations dashboard
 - Added new use-case for top 10 congested servers
 - Edited the links to carry the current time range
