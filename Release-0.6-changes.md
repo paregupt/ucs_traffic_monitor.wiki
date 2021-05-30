@@ -14,3 +14,4 @@ Front-end UI changes
 - Added location filter in top-10 panels on Locations dashboard
 - Added UTM version in the locations dashboard
 - Removed horizontal bar charts in locations dashboard using Multistat panel. Now, the bar graphs use the native grafana table gradient bars.
+- Because of the above change, the locations dashboard bar graphs offer a compact design with more high-level visualization in less space.
