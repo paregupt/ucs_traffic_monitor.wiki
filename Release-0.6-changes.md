@@ -12,3 +12,4 @@ Front-end UI changes
 - Edited the links to not open the new tab. Use browser functionality (middle-click or right click > open in new tab) if opening in a new tab is required.
 - Improved calculation of total FC and Eth traffic on locations dashboard
 - Added location filter in top-10 panels on Locations dashboard
+- Added UTM version in the locations dashboard
