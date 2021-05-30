@@ -13,5 +13,7 @@ Front-end UI changes
 - Improved calculation of total FC and Eth traffic on locations dashboard
 - Added location filter in top-10 panels on Locations dashboard
 - Added UTM version in the locations dashboard
-- Removed horizontal bar charts in locations dashboard using Multistat panel. Now, the bar graphs use the native grafana table gradient bars.
+- Removed horizontal bar charts in locations dashboard using Multistat panel. Now, the bar graphs use the native Grafana table gradient bars.
 - Because of the above change, the locations dashboard bar graphs offer a compact design with more high-level visualization in less space.
+- Fixed - Occasional showing of 0 as the total number of uplink and server ports on Locations dashboard.
+- Added new bar charts with domain name, FI ID, and port name for Eth and FC errors on Locations dashboard. Also added the errors from Server ports.
