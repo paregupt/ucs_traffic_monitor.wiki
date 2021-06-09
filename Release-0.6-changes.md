@@ -27,3 +27,9 @@ Front-end UI changes
 - In Domain traffic dashboard, under the row for tabular view of uplink and server ports, added avg, peak, errors, and port speed.
 - Using max instead of mean for all graphs. 
   - The mean calculation flattens any peaks when the traffic is fluctuating. The mean calculation may look nice, but it may mislead by hiding any high link utilization. This behavior is not visible when traffic is constant and the selected time duration is short so that Grafana interval is 1m which is also the default UTM collector polling interval. However, as the duration increases, the Grafana interval increases also, and the mean calculation flattens the peak in a group by time bucket. For example, when the interval is 1m, the max, mean, and last remain the same as the value. But when the interval is 2m, with values 10 and 2, the mean becomes 6 which is flattening the peak of 10. Using max, 10 is used which retains the peak and also retains the severity of the utilization.
+- For many single stats display, changing the time range from 
+`time > [[__to]]ms - [[5m_in_ms]]ms and time < [[__to]]ms`
+to
+`$timeFilter`
+Pros: Displays the output even if only a single data point is available in the selected timerange. The earlier implementation limits the range range to 5 minutes which may not show any results in some cases
+Cons: Relatively slower to load. Earlier implementation limits the data points within 5min only regardless of the selected time range. The changed implementation looks through the entire time range. If you select last 30 days, it will look through the entire range (for some metrics, like count, etc.).  
