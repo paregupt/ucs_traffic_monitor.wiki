@@ -1,8 +1,8 @@
-High level:
+# High level
 * Stay consistent. 
 * Don't assume that users know what you know.
 
-Nomenclature
+# Nomenclature
 
 * Use Title Capitalization for panel name.  
 For example: Server Operational State, not Server operational State
@@ -40,5 +40,11 @@ Traffic Per Domain - Ingress FC - UK
 * 
 
 
-Links and Data Links:
+# Links and Data Links
 * Carry the timestamp of the current dashboard. Use ${__url_time_range} or =from=${__from}&to={$__to}
+
+# Panel Placements
+Top right - RX Eth, Then on right - TX Eth, Then, RX FC, then TX FC
+
+# Hierarchy
+Locations > UCS Domain (includes FI) > Chassis (includes IOM) > Server (includes adapter, vHBA, and vNIC)
