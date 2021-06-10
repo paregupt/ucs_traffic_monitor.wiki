@@ -44,7 +44,9 @@ Traffic Per Domain - Ingress FC - UK
 * Carry the timestamp of the current dashboard. Use ${__url_time_range} or =from=${__from}&to={$__to}
 
 # Panel Placements
-Top right - RX Eth, Then on right - TX Eth, Then, RX FC, then TX FC
+First Eth, then FC
+First RX, then TX
+First Ingres, then Egress
 
 # Hierarchy
 Locations > UCS Domain (includes FI) > Chassis (includes IOM) > Server (includes adapter, vHBA, and vNIC)
