@@ -38,3 +38,7 @@ Traffic Per Domain - Ingress FC - UK
 * Ingress and Egress Traffic terminology is used in the context of overall UCS domain. While referencing to a specific ports, RX and TX are used. For example, while showing utilization of a FI Uplink Port, RX and TX show the traffic received and sent by that specific port. Likewise, while showing utilization of FI Server Port, RX and RX show the traffic show the traffic received and sent by that specific port. In the overall content, however, RX traffic on FI Server Port is Ingress Traffic (going to Server). Extend the same for TX traffic on FI Server Port.
 
 * 
+
+
+Links and Data Links:
+* Carry the timestamp of the current dashboard. Use ${__url_time_range} or =from=${__from}&to={$__to}
