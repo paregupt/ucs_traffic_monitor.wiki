@@ -1,9 +1,9 @@
-UTM Collector changes
+# UTM Collector changes
 
 - Pulls class MgmtEntity to get the FI leadership of primary and subordinate
 - Added location in BackplanePortStats
 
-Front-end UI changes
+# Front-end UI changes
 
 - FI-A and FI-B show their leadership states - Primary or Subordinate
 - Fixed the over-reporting of PAUSE frames in Locations dashboard
@@ -32,4 +32,10 @@ Front-end UI changes
 to
 `$timeFilter`
 Pros: Displays the output even if only a single data point is available in the selected timerange. The earlier implementation limits the range range to 5 minutes which may not show any results in some cases
-Cons: Relatively slower to load. Earlier implementation limits the data points within 5min only regardless of the selected time range. The changed implementation looks through the entire time range. If you select last 30 days, it will look through the entire range (for some metrics, like count, etc.).  
+Cons: Relatively slower to load. Earlier implementation limits the data points within 5min only regardless of the selected time range. The changed implementation looks through the entire time range. If you select last 30 days, it will look through the entire range (for some metrics, like count, etc.).
+
+# Caveats
+* In some cases, a link utilization may be shown as more than 100%. Consider any higher value same as 100%. This behavior happens because of two reasons:
+  - Clock skews in metric calculation within UCS, collection by UTM, etc. By default, the UTM collector pulls metrics every 60 seconds. To calculate the rate, the difference in bytes is divided by 60. In some cases, if the metrics are collected at 61 seconds, they still get divided by 60 resulting in > 100% reporting. I don't want to artificially hide this reality.
+  - In some cases, especially FC interfaces, the advertised speed is different from the max throughput capacity of the link. For example, 8G FC port can transmit only 6.8 Gbps. Likewise, 16G FC link can transmit only 13.8 Gbps. UTM, in favor of simplicity, using a fc_data_rate variable set at 0.85 to adjust the % utilization. 0.85 value is close, but not perfect for the different FC speeds. Hence, it reports minor deviations from the exact value. 
+In all such cases, your action plan should change with minor difference. Be it 90%, 100%, or 102%, all such values indicate that you should upgrade or move your workloads to higher capacity servers/links.
